@@ -53,8 +53,9 @@ Please take into account, that this tone is delayed so SDR-Console has enough ti
 Side-Tone functionality should be activated (piezo speaker to be connected to the adapter), so you are able to hear the tone without delay.
 <br><br>
 If you have any trouble, restart SDR-Console. In most cases the interfaces are detected afterwards.
-
-
-
+<br>
+<br>
+[← back to table of contents](./README.md)
+<br>
 
 
